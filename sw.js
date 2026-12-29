@@ -1,5 +1,5 @@
 /* Mathulis : fonctionne hors connexion. Projet séparé de Racine : le nom de la réserve commence par « mathulis- », pour que les deux applications ne se gênent pas. La page est toujours demandée au réseau d'abord, donc une nouvelle version d'index.html arrive toute seule. */
-const CACHE = 'mathulis-v2';
+const CACHE = 'mathulis-v3';
 const PAGE = ['./', './manifest.webmanifest'];
 
 self.addEventListener('install', e => {
